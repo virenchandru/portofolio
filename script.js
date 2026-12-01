@@ -1,14 +1,56 @@
 // Ganti data contoh di bawah dengan karya, proyek, dan pengalaman milikmu.
 const creativeWorks = [
   {
-    title: "Ruang untuk Bertumbuh",
-    event: "Pekan Kreatif Kampus",
-    role: "Desain visual",
+    title: "LAF Rendez-vous",
+    event: "Institut Francais Indonesia",
+    role: "Operator",
     year: "2025",
-    category: "Event",
-    description: "Eksplorasi identitas visual untuk rangkaian acara kampus, dari konsep warna hingga materi publikasi.",
-    image: "https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=900&q=85",
-    alt: "Panggung acara musik dengan sorot cahaya berwarna"
+    category: "Panitia Event",
+    description: "Ditugaskan sebagai operator film dan juga presentasi",
+    image: "assets/LAF Rendez-vous/Poster.41.42.jpeg",
+    alt: "Poster acara LAF Rendez-vous",
+    gallery: [
+      {
+        src: "assets/LAF Rendez-vous/isi didalam/foto dalam1.jpeg",
+        alt: "Peserta menghadiri pemutaran film di dalam auditorium"
+      },
+      {
+        src: "assets/LAF Rendez-vous/isi didalam/foto dalam 2.jpeg",
+        alt: "Suasana pemutaran film di auditorium"
+      }
+    ]
+  },
+  {
+    title: "La Semaine de la Francophonie",
+    event: "Institut Francais Indonesia",
+    role: "Dokumentasi kegiatan",
+    year: "2026",
+    category: "Panitia Event",
+    description: "Dokumentasi kegiatan dan pemutaran film dalam rangka La Semaine de la Francophonie.",
+    image: "assets/La Semaine de la Francophonie 2026/buat poster.png",
+    alt: "Poster La Semaine de la Francophonie 2026",
+    gallery: [
+      {
+        src: "assets/La Semaine de la Francophonie 2026/film 1.png",
+        alt: "Materi film pertama dalam rangkaian acara"
+      },
+      {
+        src: "assets/La Semaine de la Francophonie 2026/film 2.png",
+        alt: "Materi film kedua dalam rangkaian acara"
+      },
+      {
+        src: "assets/La Semaine de la Francophonie 2026/didalam/buat didalam card1.jpeg",
+        alt: "Dokumentasi kegiatan La Semaine de la Francophonie"
+      },
+      {
+        src: "assets/La Semaine de la Francophonie 2026/didalam/buat dalam card 2.jpeg",
+        alt: "Dokumentasi kegiatan La Semaine de la Francophonie"
+      },
+      {
+        src: "assets/La Semaine de la Francophonie 2026/didalam/buat dalam card 3.jpeg",
+        alt: "Dokumentasi kegiatan La Semaine de la Francophonie"
+      }
+    ]
   },
   {
     title: "Cerita di Balik Layar",
@@ -202,11 +244,19 @@ function renderExperience() {
 function showDetails(type, index) {
   const item = type === "work" ? creativeWorks[index] : projects[index];
   if (!item) return;
+  const gallery = item.gallery ?? (item.image ? [{ src: item.image, alt: item.alt }] : []);
+  const galleryContainer = document.querySelector("#modal-gallery");
   document.querySelector("#modal-kicker").textContent = type === "work" ? item.event : "Selected project";
   document.querySelector("#modal-title").textContent = item.title;
   document.querySelector("#modal-description").textContent = item.description;
   document.querySelector("#modal-role").textContent = item.role;
   document.querySelector("#modal-year").textContent = item.year;
+  galleryContainer.innerHTML = gallery.map((image) => `
+    <figure class="modal-gallery-item">
+      <img src="${escapeHTML(encodeURI(image.src))}" alt="${escapeHTML(image.alt)}" loading="lazy">
+    </figure>
+  `).join("");
+  galleryContainer.hidden = gallery.length === 0;
   modal.showModal();
 }
 
