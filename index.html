@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#f7f7f2">
+  <meta name="theme-color" content="#F5F5DC">
   <meta name="description" content="Portofolio Viren Chandru Kumar, mahasiswa Informatika yang tertarik pada desain, teknologi, dan kolaborasi.">
   <title>Viren Chandru Kumar — Portofolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,115 +15,125 @@
 <body>
   <a class="skip-link" href="#main">Lewati ke konten</a>
   <header class="site-header">
-    <a class="brand" href="#home" aria-label="Viren, ke halaman awal">VK<span>.</span></a>
+    <a class="brand" href="#home" aria-label="Viren, ke halaman awal">VK<span> / </span>PORTOFOLIO</a>
     <nav class="site-nav" id="site-nav" aria-label="Navigasi utama">
-      <a class="nav-link is-active" href="#home">Home</a>
+      <a class="nav-link is-active" href="#home">Awal</a>
       <a class="nav-link" href="#creative">Karya</a>
-      <a class="nav-link" href="#projects">Projects</a>
-      <a class="nav-link" href="#experience">Experience</a>
-      <a class="nav-link" href="#mentoring">Mentoring</a>
-      <a class="nav-link" href="#contact">Contact</a>
+      <a class="nav-link" href="#projects">Proyek</a>
+      <a class="nav-link" href="#experience">Perjalanan</a>
+      <a class="nav-link" href="#contact">Kontak</a>
     </nav>
-    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Aktifkan mode gelap" aria-pressed="false">
-      <span class="theme-icon" aria-hidden="true">☾</span>
-    </button>
-    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="site-nav">
-      <span></span><span></span>
-    </button>
+    <div class="header-actions">
+      <span class="header-location">TANGERANG · ID</span>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Aktifkan mode gelap" aria-pressed="false">
+        <span class="theme-icon" aria-hidden="true">☾</span>
+      </button>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span>
+      </button>
+    </div>
   </header>
 
   <main id="main">
-    <section class="hero section-shell" id="home" aria-labelledby="hero-title">
-      <div class="hero-copy reveal">
-        <p class="eyebrow"><span class="status-dot"></span> Mahasiswa Informatika · Indonesia</p>
-        <h1 id="hero-title">Viren Chandru<br><span>Kumar.</span></h1>
-        <div class="hero-bottom">
-          <p class="hero-tagline">Merangkai ide, desain, dan teknologi menjadi pengalaman yang berarti.</p>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> Mahasiswa Informatika · Indonesia</p>
+          <h1 id="hero-title">Halo,<br>aku <span>Viren.</span></h1>
+          <div class="hero-intro">
+            <span class="hero-index">01 / PROFIL</span>
+            <p>Merangkai ide, desain, dan teknologi menjadi pengalaman yang berarti.</p>
+          </div>
+          <a class="hero-cta" href="#creative">Jelajahi karya <span aria-hidden="true">↓</span></a>
         </div>
-      </div>
-
-      <div class="hero-gallery" aria-label="Foto profil Viren">
-        <div class="hero-portrait-card">
-          <img class="hero-portrait" src="assets/foto_himtika_fix-removebg-preview.png" alt="Viren mengenakan jas almamater">
+        <div class="hero-visual">
+          <span class="hero-stamp" aria-hidden="true">IDEAS<br>INTO<br>FORM</span>
+          <div class="hero-portrait-card">
+            <img class="hero-portrait" src="assets/foto_himtika_fix-removebg-preview.png" alt="Viren mengenakan jas almamater">
+          </div>
           <div class="portrait-caption">
             <span>VIREN CHANDRU KUMAR</span>
-            <span>Informatika · PRADITA UNIVERSITY</span>
+            <span>INFORMATIKA · PRADITA UNIVERSITY</span>
           </div>
+          <span class="hero-side-note">DESAIN · TEKNOLOGI · KOLABORASI</span>
         </div>
-      </div>
-
-      <div class="hero-footnote reveal">
-        <span>PERNAH TERLIBAT</span>
-        <p>Acara kampus <i>·</i> Komunitas kreatif <i>·</i> Industri printing</p>
+        <div class="hero-footer">
+          <span>PORTOFOLIO PERSONAL</span>
+          <p>Acara kampus <i>✳</i> Komunitas kreatif <i>✳</i> Industri printing</p>
+          <span>SCROLL UNTUK MELIHAT</span>
+        </div>
       </div>
     </section>
 
-    <section class="content-section section-shell" id="creative" aria-labelledby="creative-title">
-      <div class="section-heading reveal">
-        <div>
-          <p class="eyebrow">01 — Cerita dalam visual</p>
-          <h2 id="creative-title">Creative <span>Media</span></h2>
+    <section class="work-section" id="creative" aria-labelledby="creative-title">
+      <div class="section-shell">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">02 / CATATAN VISUAL</p>
+            <h2 id="creative-title">Dibuat<br><span>dengan rasa.</span></h2>
+          </div>
+          <p class="section-intro">Potongan cerita dari kegiatan, kolaborasi, dan eksperimen visual.</p>
         </div>
-        <p class="section-intro">Eksperimen visual dan dokumentasi ide dari berbagai kegiatan.</p>
+        <div class="filter-row" id="creative-filters" aria-label="Filter kategori karya"></div>
+        <div class="creative-grid" id="creative-grid" aria-live="polite"></div>
       </div>
-      <div class="filter-row reveal" id="creative-filters" aria-label="Filter kategori karya"></div>
-      <div class="creative-grid" id="creative-grid" aria-live="polite"></div>
     </section>
 
-    <section class="content-section section-shell section-tint" id="projects" aria-labelledby="projects-title">
-      <div class="section-heading reveal">
-        <div>
-          <p class="eyebrow">02 — Dari ide ke implementasi</p>
-          <h2 id="projects-title">Selected <span>Projects</span></h2>
+    <section class="project-section" id="projects" aria-labelledby="projects-title">
+      <div class="section-shell">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">03 / IDE MENJADI PRODUK</p>
+            <h2 id="projects-title">Hal yang<br><span>kubangun.</span></h2>
+          </div>
+          <p class="section-intro">Eksplorasi teknologi yang berangkat dari kebutuhan dan rasa ingin tahu.</p>
         </div>
-        <p class="section-intro">Proyek teknis untuk belajar, bereksperimen, dan memecahkan masalah.</p>
+        <div class="project-grid" id="project-grid"></div>
       </div>
-      <div class="project-grid" id="project-grid"></div>
     </section>
 
-    <section class="content-section section-shell" id="experience" aria-labelledby="experience-title">
-      <div class="section-heading reveal">
-        <div>
-          <p class="eyebrow">03 — Belajar lewat pengalaman</p>
-          <h2 id="experience-title">Experience<span>.</span></h2>
+    <section class="journey-section" id="experience" aria-labelledby="experience-title">
+      <div class="section-shell journey-layout">
+        <div class="journey-heading">
+          <p class="eyebrow">04 / PROSES YANG MEMBENTUK</p>
+          <h2 id="experience-title">Terus<br><span>bertumbuh.</span></h2>
+          <p>Setiap ruang kerja dan komunitas mengajarkan perspektif baru.</p>
         </div>
-        <p class="section-intro">Ruang untuk bekerja sama, belajar hal baru, dan memberi kontribusi.</p>
+        <div class="timeline" id="experience-timeline"></div>
       </div>
-      <div class="timeline" id="experience-timeline"></div>
     </section>
 
     <section class="mentoring-section" id="mentoring" aria-labelledby="mentoring-title">
-      <div class="section-shell mentoring-inner reveal">
-        <p class="eyebrow">04 — Berbagi dan bertumbuh</p>
+      <div class="section-shell mentoring-inner">
+        <p class="eyebrow">05 / BERBAGI DAN BERTUMBUH</p>
+        <span class="mentoring-number" aria-hidden="true">05</span>
         <h2 id="mentoring-title">Awal yang baik<br>dimulai <span>bersama.</span></h2>
         <div class="mentoring-copy">
           <p>Sebagai mentor mahasiswa baru, saya membantu mentee mengenal lingkungan kampus, menyusun prioritas belajar, dan menemukan cara beradaptasi yang nyaman.</p>
           <p>Lewat diskusi rutin dan berbagi pengalaman, saya ingin membuat masa transisi terasa lebih terarah sekaligus membangun rasa percaya diri untuk memulai perjalanan kuliah.</p>
         </div>
-        <span class="mentoring-mark" aria-hidden="true">M.</span>
       </div>
     </section>
 
     <section class="contact-section section-shell" id="contact" aria-labelledby="contact-title">
-      <div class="contact-copy reveal">
-        <p class="eyebrow">05 — Mari terhubung</p>
-        <h2 id="contact-title">Punya ide?<br><span>Let’s talk.</span></h2>
-        <p>Saya terbuka untuk kolaborasi, obrolan kreatif, atau kesempatan belajar baru.</p>
-      </div>
-      <div class="contact-details reveal">
-        <a class="contact-email" href="mailto:[email-anda]">[email-anda]</a>
-        <div class="social-links">
-          <a href="https://www.linkedin.com/in/[username]" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
-          <a href="https://github.com/[username]" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-          <a href="https://www.instagram.com/[username]" target="_blank" rel="noreferrer">Instagram <span aria-hidden="true">↗</span></a>
+      <p class="eyebrow">06 / PINTU SELALU TERBUKA</p>
+      <div class="contact-main">
+        <h2 id="contact-title">Ada cerita<br>untuk <span>dibuat?</span></h2>
+        <div class="contact-details">
+          <p>Saya terbuka untuk kolaborasi, obrolan kreatif, atau kesempatan belajar baru.</p>
+          <a class="contact-email" href="mailto:[email-anda]">[email-anda] <span aria-hidden="true">↗</span></a>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/[username]" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+            <a href="https://github.com/[username]" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a href="https://www.instagram.com/[username]" target="_blank" rel="noreferrer">Instagram ↗</a>
+          </div>
         </div>
-        <a class="button-link" href="mailto:[email-anda]">Kirim email <span aria-hidden="true">↗</span></a>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer section-shell">
-    <a class="brand" href="#home">VK<span>.</span></a>
+  <footer class="site-footer">
+    <a class="brand" href="#home">VK<span> / </span>PORTOFOLIO</a>
     <p>Dibuat dengan rasa ingin tahu <span aria-hidden="true">✳</span> © <span id="current-year"></span> Viren Chandru Kumar</p>
     <a href="#home" class="back-top">Kembali ke atas ↑</a>
   </footer>
@@ -133,6 +143,9 @@
     <p class="eyebrow" id="modal-kicker"></p>
     <h2 id="modal-title"></h2>
     <p class="modal-description" id="modal-description"></p>
+    <a class="button-link" id="modal-project-link" href="#" target="_blank" rel="noreferrer" hidden>
+      Kunjungi website <span aria-hidden="true">↗</span>
+    </a>
     <div class="modal-gallery" id="modal-gallery" aria-label="Galeri foto"></div>
     <dl class="modal-meta">
       <div><dt>Peran</dt><dd id="modal-role"></dd></div>

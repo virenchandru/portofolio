@@ -53,83 +53,73 @@ const creativeWorks = [
     ]
   },
   {
-    title: "Cerita di Balik Layar",
-    event: "Dokumentasi Komunitas",
+    title: "Media Kreatif Event HIMTIKA",
+    event: "Himpunan Mahasiswa Informatika",
     role: "Media kreatif",
-    year: "2024",
-    category: "Dokumentasi",
-    description: "Kumpulan visual yang menangkap proses, suasana, dan momen kolaborasi di balik sebuah kegiatan.",
-    image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85",
-    alt: "Tim kreatif sedang berdiskusi di depan laptop"
-  },
-  {
-    title: "Satu Langkah, Banyak Cerita",
-    event: "Orientasi Mahasiswa Baru",
-    role: "Desain publikasi",
-    year: "2024",
-    category: "Desain",
-    description: "Materi visual untuk membantu menyampaikan informasi kegiatan orientasi dengan cara yang hangat dan mudah dipahami.",
-    image: "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=900&q=85",
-    alt: "Peserta berkumpul dan berkolaborasi dalam sebuah kegiatan"
-  },
-  {
-    title: "Warna dalam Gerak",
-    event: "Eksperimen Personal",
-    role: "Eksplorasi visual",
-    year: "2025",
-    category: "Eksperimen",
-    description: "Latihan komposisi yang menggabungkan bentuk geometris, tekstur, dan palet warna kontras.",
-    image: "https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=900&q=85",
-    alt: "Bentuk abstrak berwarna dengan komposisi dinamis"
-  },
-  {
-    title: "Merayakan Kebersamaan",
-    event: "Festival Mahasiswa",
-    role: "Tim media",
-    year: "2023",
+    year: "2026",
     category: "Event",
-    description: "Dokumentasi visual suasana festival dan cerita orang-orang yang membuat acara terasa hidup.",
-    image: "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=900&q=85",
-    alt: "Penonton menikmati penampilan di panggung acara"
-  },
-  {
-    title: "Ide Jadi Aksi",
-    event: "Program Komunitas",
-    role: "Desain grafis",
-    year: "2023",
-    category: "Desain",
-    description: "Rangkaian desain digital untuk mengajak komunitas ikut terlibat dalam kegiatan bersama.",
-    image: "https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=900&q=85",
-    alt: "Poster dan materi desain grafis dengan berbagai warna"
+    description: "Kumpulan materi visual untuk beberapa event HIMTIKA Pradita University.",
+    image: "assets/gabungan1.jpeg",
+    alt: "Poster Musyawarah Besar HIMTIKA 2026",
+    gallery: [
+      {
+        src: "assets/gabungan2.jpeg",
+        alt: "Poster acara Bits and Bytes"
+      },
+      {
+        src: "assets/gabungan3.jpeg",
+        alt: "Poster seminar AI as an Academic Co-Pilot"
+      }
+    ]
   }
 ];
 
 const projects = [
   {
-    title: "Campus Connect",
-    role: "Merancang antarmuka dan membangun prototipe web untuk mempermudah akses informasi kegiatan kampus.",
-    year: "2025",
-    tech: ["HTML", "CSS", "JavaScript"],
-    description: "Prototipe direktori kegiatan kampus yang mengumpulkan informasi acara dan komunitas dalam satu tampilan.",
-    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1100&q=85",
-    alt: "Tampilan analitik dan antarmuka web pada layar laptop"
+    title: "RepForge",
+    role: "Membuat aplikasi mobile untuk pencatatan workout gym",
+    year: "2026",
+    tech: ["Flutter", "Laravel", "PostGreSql"],
+    description: "RepForge adalah aplikasi mobile untuk mencatat latihan dan membantu pengguna memantau perkembangan latihan mereka secara konsisten.",
+    image: "assets/gambarrepforge.jpeg",
+    alt: "Tampilan aplikasi mobile RepForge untuk mencatat latihan"
   },
   {
-    title: "Task Garden",
-    role: "Membuat aplikasi daftar tugas sederhana dengan fokus pada alur yang ringan dan mudah digunakan.",
-    year: "2024",
-    tech: ["JavaScript", "CSS", "Local Storage"],
-    description: "Aplikasi pengelola tugas dengan status progres dan penyimpanan lokal untuk membantu menyusun aktivitas harian.",
-    image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1100&q=85",
-    alt: "Meja kerja dengan laptop dan catatan perencanaan"
+    title: "PopCorner",
+    role: "Membuat aplikasi untuk melihat review dan rating film",
+    year: "2026",
+    tech: ["HTML", "CSS", "PHP"],
+    description: "Platform berbasis web untuk menemukan film dan serial TV, melihat informasi terperinci, serta berbagi penilaian dan ulasan pengguna.",
+    image: "assets/fotopopcorner.png",
+    alt: "Tampilan aplikasi web PopCorner untuk ulasan film"
+  },
+  {
+    title: "Sunyi yang Diusik",
+    role: "Pewawancara, pembuat videografis, penyusun pertanyaan & proposal",
+    year: "2026",
+    tech: ["Kewarganegaraan"],
+    description: "Proyek tentang Nyepi di Bali dan suasana hening yang menjadi bagian penting dari perayaannya.",
+    image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&w=1100&q=85",
+    alt: "Pemandangan pura di Bali",
+    gallery: [
+      {
+        src: "assets/sunyi yang diusik.png",
+        alt: "Ilustrasi proyek Sunyi yang Diusik tentang Nyepi Bali"
+      },
+      {
+        src: "assets/sunyi yang diusik2.png",
+        alt: "Dokumentasi wawancara untuk proyek Sunyi yang Diusik"
+      }
+    ],
+    link: "https://blog-sunyi-yang-di-usik.vercel.app/"
   }
 ];
 
 const experiences = [
   {
-    place: "Nama Perusahaan Printing",
+    place: "CV Delima Putra Printing",
     position: "Peserta magang",
-    duration: "[Bulan Tahun – Bulan Tahun]",
+    duration: "18 Desember 2023 – 18 Maret 2024",
     points: [
       "Mengenal alur kerja dan tahapan produksi di lingkungan percetakan.",
       "Membantu menyiapkan file desain serta memeriksa detail sebelum proses cetak.",
@@ -137,22 +127,21 @@ const experiences = [
     ]
   },
   {
-    place: "Kegiatan Kampus",
-    position: "Mentor mahasiswa baru",
-    duration: "[Tahun]",
+    place: "Himpunan Mahasiswa Informatika Pradita University",
+    position: "Sekretaris",
+    duration: "April 2026 - November 2026",
     points: [
-      "Mendampingi mahasiswa baru dalam proses adaptasi ke lingkungan kampus.",
-      "Berbagi informasi tentang kebiasaan belajar dan sumber daya yang tersedia.",
-      "Membuka ruang diskusi agar mentee lebih percaya diri menjalani perkuliahan."
+      "Menyiapkan surat-menyurat untuk kebutuhan organisasi dan kegiatan.",
+      "Mendukung kebutuhan administrasi dalam persiapan kegiatan HIMTIKA."
     ]
   },
   {
-    place: "Organisasi atau Event",
-    position: "Anggota tim media",
-    duration: "[Tahun]",
+    place: "Argos Club Pradita University",
+    position: "Sekretaris",
+    duration: "Mei 2026 - Sekarang",
     points: [
-      "Berkolaborasi menyiapkan materi komunikasi visual untuk kegiatan.",
-      "Membantu mendokumentasikan momen dan membagikan informasi acara."
+      "Mendukung administrasi dan pencatatan kegiatan Argos Club.",
+      "Membantu koordinasi kebutuhan sekretariat untuk kegiatan klub."
     ]
   }
 ];
@@ -221,6 +210,7 @@ function renderProjects() {
           <p>${escapeHTML(project.role)}</p>
         </div>
         <div class="project-tech">${project.tech.map((item) => `<span>${escapeHTML(item)}</span>`).join("")}</div>
+        <span class="card-action">Lihat detail <span aria-hidden="true">↗</span></span>
       </div>
     </article>
   `).join("");
@@ -251,6 +241,9 @@ function showDetails(type, index) {
   document.querySelector("#modal-description").textContent = item.description;
   document.querySelector("#modal-role").textContent = item.role;
   document.querySelector("#modal-year").textContent = item.year;
+  const projectLink = document.querySelector("#modal-project-link");
+  projectLink.hidden = type !== "project" || !item.link;
+  if (type === "project" && item.link) projectLink.href = item.link;
   galleryContainer.innerHTML = gallery.map((image) => `
     <figure class="modal-gallery-item">
       <img src="${escapeHTML(encodeURI(image.src))}" alt="${escapeHTML(image.alt)}" loading="lazy">
